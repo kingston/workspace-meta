@@ -62,7 +62,7 @@ export function discoverPackages(
       const pkg: Package = {
         name: workspace.package.name || workspace.location,
         path: workspace.location,
-        packageJson: workspace.package as PackageJson,
+        packageJson: workspace.package,
       };
 
       if (!packageGlob || matchesGlob(workspacePath, pkg, packageGlob)) {
