@@ -28,6 +28,7 @@ export function ensureFileFromTemplate(
         `Failed to read template file "${templatePath}" from config directory: ${
           error instanceof Error ? error.message : String(error)
         }`,
+        { cause: error },
       );
     }
   };

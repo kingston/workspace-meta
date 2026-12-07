@@ -70,6 +70,7 @@ export async function loadConfig(
   } catch (error) {
     throw new Error(
       `Failed to load configuration from ${configPath}: ${error instanceof Error ? error.message : String(error)}`,
+      { cause: error },
     );
   }
 }

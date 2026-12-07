@@ -81,6 +81,7 @@ export async function initCommand(workspaceRoot: string): Promise<void> {
   } catch (error) {
     throw new Error(
       `Failed to create configuration file: ${error instanceof Error ? error.message : String(error)}`,
+      { cause: error },
     );
   }
 }
