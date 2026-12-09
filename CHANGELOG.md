@@ -1,5 +1,11 @@
 # workspace-meta
 
+## 0.1.7
+
+### Patch Changes
+
+- d4a32e7: Errors thrown when creating the config file, loading the config, or reading a template file now keep the original error as their `cause`.
+
 ## 0.1.6
 
 ### Patch Changes
